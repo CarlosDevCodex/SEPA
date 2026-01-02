@@ -1,0 +1,519 @@
+<?page id="paginaIndex" title="" cacheable="false" 	language="xul/html" zscriptLanguage="Java" ?>
+<?meta content="text/html; charset=UTF-8" pageEncoding="UTF-8" ?>
+<?component name="childInclude" extends="include" progressing="true" ?>
+<zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
+	<window id="wdw_poll" border="none"
+		apply="com.dtie.gob.poll.controller.PollController" width="1300px"
+		height="100%" style="border:0px:margin:0px;">
+		<borderlayout>
+			<north>
+				<div>
+					<div style="height:122.75px">
+						<image src="/images/banner_content.fw.png" />
+					</div>
+					<div
+						style="width:200px;height:25px;margin:2px auto;font-color:#4682B4;font-size:25px;">
+						<hbox>
+							<label value="Fecha :" />
+							<label id="lbl_day" value="" />
+							-
+							<label id="lbl_nameMonth" value="" />
+							-
+							<label id="lbl_year" value="" />
+						</hbox>
+					</div>
+					<div
+						style="width:300px;height:24px;margin:3px auto;">
+
+						RESOLUCIÓN JEFATURAL N' 028-2015 INEI
+					</div>
+
+					<div width="100%" height="45px"
+						style="border:solid 1px  #8C9195;margin:0px auto;background:#FEF8DE;padding:10px;">
+						<label value="ESTA ENCUESTA TIENE SOLO FINES ESTADÍSTICOS  AMPARADA POR EL D.L. N°604  D.S. 043- 2001-PCM-ART.97,  DE SECRETO ESTADÍSTICO Y SERA UTILIZADA PARA MEJORAR LA ESTIMACIÓN DE LA ACTIVIDAD PRODUCTIVA DEL PAÍS." />
+
+					</div>
+
+<!-- 	barra toolbar -->
+					<div>    
+
+
+
+			<toolbar>
+			<toolbarbutton label="Periodo"   id="tl_menu_parameters" />
+			<toolbarbutton label="Cerrar"       id="tl_menu_exit" />
+			</toolbar>		
+					
+					
+					</div>  
+<!-- 	 fin  barra toolbar -->
+
+				</div>
+
+			</north>
+			<center autoscroll="true">
+				<vbox>
+					<div width="100%" height="60px"
+						style="border:solid 1px  #8C9195;margin:0px auto;background:#FFFFCC;padding:10px;">
+						<label 	value="OBJETIVO DE LA ENCUESTA: DISPONER DE INFORMACIÓN DE LAS ENTIDADES EN LOS TRES ÁMBITO DE GOBIERNO, NACIONAL, REGIONAL Y LOCAL, RESPECTO A LA REMUNERACIÓN Y PERSONAL OCUPADO SEGÚN RÉGIMEN LABORAL, GRUPO OCUPACIONAL, CARGO ESTRUCTURAL, CON EL MAYOR NIVEL DE DESAGREGACIÓN, DE MANERA QUE POSIBILITE LA CONSTRUCCIÓN DE UN ÍNDICE DE PRECIOS DE REMUNERACIONES DEL SECTOR PÚBLICO, EL MISMO QUE SERÁ UTILIZADO PARA EL CÁLCULO DEL SECTOR SERVICIOS DE GOBIERNO." />
+					</div>
+					<div>
+						<div width="100%"	style="padding:5px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1px solid #8C9195;">
+ 								<label value="1. DATOS GENERALES DE LA ENTIDAD"  style="font-size:15px;font-weight:bold;"  />
+						</div>
+						<div style="width:100%;">
+							<!-- 						  INFORMACIÓN DE LA ENTIDAD -->
+
+							<h:br />
+							<h:table cellpadding="0" cellspacing="0" style="width:100%;   border-spacing:0px;">
+								<h:tr>
+									<h:th colspan="3" style="font-size:12px;" >
+										1.1 INFORMACIÓN DE LA ENTIDAD
+									</h:th>
+								</h:tr>
+								<h:tr>
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-top: 1.7px solid #8C9195; border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										GOBIERNO
+									</h:td>
+
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+						
+											
+											
+										   <listbox id="lb_organization"
+											disabled="true" mold="select" rows="1" width="170px"
+											height="20px" /><label value="(*)"  tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+											
+											
+									</h:td>
+
+
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td 
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-top: 1.7px solid #8C9195; border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										SECTOR
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+
+
+										<listbox id="lb_sec"
+											disabled="true" mold="select" rows="1" width="170px"
+											height="20px" /><label value="(*)"
+											tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+
+
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1.7px solid #8C9195;width: 200px;">
+										ENTIDAD
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+
+
+                                     <textbox id="tb_pli"  style="text-transform: uppercase;"  disabled="true"   width="180px"/>
+										<label value="(*)" 
+										
+										tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+
+								</h:tr>
+
+								<h:tr>
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										DIRECCIÓN
+									</h:td>
+
+
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+										<textbox id="tb_address"    style="text-transform: uppercase;"  disabled="true"  />
+										<label value="(*)"  tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										
+										TELÉFONO
+										<image style="cursor:pointer" popup="telefono"    src="/images/QuestionmarkButton-16x16.png" />
+										
+									</h:td>
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;">
+										
+										<textbox id="tb_phone"   style="text-transform: uppercase;"  disabled="true" maxlength="16" >
+										<attribute w:name="doKeyPress_">
+														<![CDATA[
+														function(evt){if(!this._shallIgnore(evt,"0123456789-()"))
+														this.$doKeyPress_(evt);
+														} 
+														]]>
+										</attribute>  
+										</textbox>
+										
+										<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;border-right: 1.7px solid #8C9195;border-left: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width:200px;">
+										WEB
+									</h:td>
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+										<textbox id="tb_email"   style="text-transform: uppercase;"  disabled="true"    maxlength="400" />
+										<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+								</h:tr>
+								<h:tr>
+									<h:th colspan="3" style="font-size:12px;font-size:11px;" >
+										<h:br />
+										1.2 UBICACIÓN GEOGRÁFICA
+									</h:th>
+								</h:tr>
+								<h:tr>
+									<h:td
+										style="font-size:13px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1.7px solid #8C9195;width: 200px;">
+										DEPARTAMENTO
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;width:200px;">
+										<listbox id="lb_department"
+											disabled="true" mold="select" rows="1" width="170px"
+											height="20px" />
+										<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+									<h:td
+										style="font-size:13px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1.7px solid #8C9195;width: 200px;">
+										PROVINCIA
+									</h:td>
+									<h:td
+										style="border-top:1.7px solid #8C9195;border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195;width:200px;">
+										<listbox id="lb_province"
+											disabled="true" mold="select" rows="1" width="150px"
+											height="20px" />
+										<label value="(*)"  tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1.7px solid #8C9195;width: 200px;">
+										DISTRITO
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195 ; width: 200px;">
+										<listbox id="lb_district"
+											disabled="true" mold="select" rows="1" width="156px"
+											height="20px" />
+										<label value="(*)"  tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+
+								</h:tr>
+							</h:table>
+							<!-- 						  FIN  INFORMACIÓN DE LA ENTIDAD -->
+
+						</div>
+
+						<space width="1px" />
+
+						<!--    SECCION DE RESPONSABLE -->
+
+						<div width="100%"
+							style="padding:5px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1px solid #8C9195;">
+							<label value="2. DATOS DEL INFORMANTE"  style="font-size:15px;font-weight:bold;"  />
+						</div>
+
+						<div width="100%" height="45px"
+							style="border:solid 1px  #8C9195;margin:0px auto;background:#FFFFCC;padding:10px;">
+							<label
+								value="INSTRUCCIÓN: REVISE LOS DATOS PRESENTADOS A CONTINUACIÓN TENIENDO EN CUENTA LA VIGENCIA DE LOS MISMOS. EN EL CASO DE QUE DETECTESE ALGUNA IMPRECISIÓN O VACIO, DEBERÁ PROCEDER A MODIFICAR O ACTUALIZAR EL DATO." />
+						</div>
+						<space width="1px" />
+						<div style="width:100%;">
+
+							<!-- 						  INFORMACIÓN DE LA ENTIDAD -->
+
+							<h:table cellpadding="0" cellspacing="0"
+								style="width:100%;   border-spacing:0px;">
+
+								<h:tr>
+
+								</h:tr>
+
+								<h:tr>
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-top: 1.7px solid #8C9195; border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										APELLIDOS Y NOMBRES
+									</h:td>
+
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+										<textbox
+											id="tx_name_responsible"  disabled="true"   style="text-transform: uppercase;"  />
+											
+											<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />
+									</h:td>
+
+
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-top: 1.7px solid #8C9195; border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 200px;">
+										CARGO
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+
+										<hbox>
+											<listbox id="lb_position"
+												disabled="true" mold="select"  style="text-transform: uppercase;" rows="1" width="156px"
+												height="20px" />
+												
+											<button id="bn_add_position"  
+												image="/images/Agregar.png" />
+												
+											<label value="(*)"  tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />	
+												
+										</hbox>
+
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1.7px solid #8C9195;width:150px;">
+										TELÉFONO
+									</h:td>
+									<h:td
+										style="border-top: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+
+										<textbox id="tx_phone_responsible"  style="text-transform: uppercase;"  disabled="true"  maxlength="10" >
+											<attribute w:name="doKeyPress_">
+														<![CDATA[
+														function(evt){if(!this._shallIgnore(evt,"0123456789"))
+														this.$doKeyPress_(evt);
+														} 
+														]]>
+										</attribute>
+										</textbox>
+										
+										<label value="(*)"
+											style="color:#FF0000;"   tooltiptext="Campo Obligatorio" />
+
+
+									</h:td>
+
+								</h:tr>
+
+								<h:tr>
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-right:1.7px solid #8C9195;border-bottom:1.7px solid #8C9195; background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 150px;">
+										CORREO ELECTRÓNICO
+									</h:td>
+
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+										<textbox id="tx_mail_responsible"  style="text-transform: uppercase;"
+											  disabled="true" />
+											  
+											  
+											  
+										<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />	
+											
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;border-left: 1.7px solid #8C9195;border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width: 250px;">
+										OFICINA A LA QUE PERTENECE
+									</h:td>
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;">
+										<hbox>
+											<listbox id="lb_office" style="text-transform: uppercase;"
+												disabled="true" mold="select" rows="1" width="156px"
+												height="20px" />
+											<button
+												id="bn_add_office" image="/images/Agregar.png"   />
+											<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />	
+
+										</hbox>
+									</h:td>
+									<h:td>
+										<space />
+									</h:td>
+
+									<h:td
+										style="font-size:13px;border-right: 1.7px solid #8C9195;border-left: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;width:200px;">
+										FECHA
+									</h:td>
+									<h:td
+										style="border-right: 1.7px solid #8C9195;border-bottom: 1.7px solid #8C9195">
+										
+									
+									
+										<textbox id="tb_date_responsible"	 style="text-transform: uppercase;"  disabled="true" />
+									
+									
+											
+											
+											
+											
+										<label value="(*)" tooltiptext="Campo Obligatorio"
+											style="color:#FF0000;" />	
+											
+											
+									</h:td>
+								</h:tr>
+							</h:table>
+						</div>
+
+
+
+
+						<space width="1px" />
+						<div align="center" width="100%" height="80px"
+							style="border:solid 1px  #8C9195;margin:0px auto;background:#FEF8DE;padding:10px;">
+
+                                 
+  <vbox>                               
+                                 <button label="Guardar" id="bn_save"  disabled="true" height="30px"  width="300px" mold="trendy"/>
+  
+  <hbox>
+		                          <label value="Sede: " />
+		                          
+									   <listbox id="lb_sede" disabled="true" mold="select" rows="1" width="230px" height="25px" style="select {font-family: sans-serif; font-size: 11px;}">
+										<listitem    value="00"   label="-SELECCIONE-" />
+										<listitem    value="01"   label="CENTRAL" />
+										<listitem    value="02"   label="DEPARTAMENTAL" />
+										
+									</listbox>
+
+</hbox>
+
+</vbox>						
+							
+							
+							
+							
+
+
+						</div>
+
+
+
+						<!--  FIN   SECCION DE RESPONSABLE -->
+
+
+						<h:br />
+
+						<div width="100%"
+							style="padding:5px;background:#EAEFF3;height:30px;color:#475F59;font-weight:580;border: 1px solid #8C9195;">
+
+							<label value="3. PROMEDIO DE LA REMUNERACIÓN PERMANENTE
+							INDIVIDUAL"  style="font-size:15px;font-weight:bold;"  />
+
+							
+
+						</div>
+
+
+						<div width="100%" height="77px"
+							style="border:solid 1px  #8C9195;margin:0px auto;background:#FFFFCC;padding:10px;">
+							<label
+								value="INSTRUCCIÓN: REGISTRE EL NÚMERO DE PERSONAL REMUNERADO (PERMANENTE) Y EL TOTAL, DEL MES DE REFERENCIA." />
+							<h:br />
+							<label
+									value="PERSONAL REMUNERADO: ES EL NÚMERO DE PERSONAS QUE TRABAJAN EN LA ENTIDAD Y QUE PERCIBEN UN SUELDO, SALARIO, COMISIÓN U OTRAS ASIGNACIONES MONETARIAS. COMPRENDE A LOS TRABAJADORES PERMANENTES (FIJOS), SEAN O CONTRATADOS BAJO LAS DIFERENTES REGÍMENES LABORALES Y LAS DIFERENTES MODALIDADES DE CONTRATACIÓN (CAS, RÉGIMEN ADMINISTRATIVO, RÉGIMEN PRIVADO, OTROS). ASIMISMO, PARA EL CASO ESPECÍFICO DE ESTA ENCUESTA SE DEBERÁ CONSIDERAR AL PERSONAL QUE LABORA BAJO LOCACIÓN DE SERVICIOS." />
+
+						</div>
+
+
+
+
+						<!--  tabla -->
+
+
+
+						<div id="divCenter">
+
+							<childInclude id="window_child">
+							</childInclude>
+						</div>
+
+
+
+
+						<!--      fin tabla -->
+
+					</div>
+
+					<h:br />
+					<div width="100%" height="60px"
+						style="border:solid 1px  #8C9195;margin:0px auto;background:#FFFFCC;padding:10px;">
+						<label
+							value="ES IMPRESCINDIBLE LA ABSOLUCIÓN DE ESTE FORMULARIO POR PARTE DE LA ENTIDAD QUE USTED REPRESENTA, PARA ELLO DEBE SEGUIR LAS INSTRUCCIONES QUE SE DETALLAN Y EN CASO QUE SE TUVIERA ALGUNA CONSULTA COMUNÍQUESE  A LOS TELÉFONOS: 203-2640, ANEXOS: 9374/9378 Y/O AL CORREO ELECTRÓNICO: WCHAMBIC@INEI.GOB.PE, RUBEN.JACOBI@INIE.GOB.PE. DIRECCIÓN DEL INEI - DIRECCIÓN TÉCNICA DE INDICADORES ECONÓMICOS: AV. GENERAL GARZÓN N°658, OFICINA 305, JESÚS MARÍA - LIMA." />
+					</div>
+
+
+
+
+				</vbox>
+			</center>
+			<south />
+
+		</borderlayout>
+	</window>
+
+     <popup id="telefono" width="300px">
+        <html><![CDATA[
+                     
+                  (99)9999999-9999  
+                     
+                       
+         ]]></html>
+       </popup>
+    <script src="/js/foo.js" defer="true"/>
+	<script type="text/javascript" src="/js/jquery.maskedinput.min.js" />
+	<script type="text/javascript" src="/js/jquery.watermarkinput.js" />
+
+</zk>

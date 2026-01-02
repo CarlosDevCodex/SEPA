@@ -1,0 +1,35 @@
+
+
+<?page title="Cargo" contentType="text/html;charset=UTF-8"?>
+<zk>
+	<window id="wn_responsibleAssignment" width="400px" height="395px"
+		closable="true" title="Cargo" border="normal"
+		apply="com.dtie.gob.responsible.assignment.controller.ResponsibleAssignmentController">
+		<borderlayout>
+			<north>
+				<hbox>
+					<textbox id="tb_responsibleAssignment"
+						width="275px" />
+					<button label="Guardar"
+						id="bn_responsibleAssignment" />
+				</hbox>
+			</north>
+			<center>
+
+				<listbox id="lb_responsibleAssignment"
+				mold="paging"  width="100%"
+							pageSize="4" pagingPosition="top"  height="650px" >
+					<listhead>
+						<listheader label="Orden" width="20%" />
+						<listheader label="Cargo" width="60%" />
+						<listheader label="" width="20%"  visible="false"/>
+					</listhead>
+					<listitem />
+				</listbox>
+
+			</center>
+			<south></south>
+		</borderlayout>
+	</window>
+</zk>
+

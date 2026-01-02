@@ -1,0 +1,159 @@
+<?meta content="text/html; charset=UTF-8" pageEncoding="UTF-8" ?>
+<?component name="childInclude" extends="include" progressing="true" ?>
+<zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
+
+
+
+	<style>body{ background-image:url('images/fondo_di.jpg'); }</style>
+	<window
+		style="margin:0 auto; boder:1px 1px;border-radius: 25px 25px 25px 25px;-moz-border-radius: 25px 25px 25px 25px;-webkit-border-radius: 25px 25px 25px 25px;
+    border: 0px solid #000000;   -webkit-box-shadow: -6px 7px 14px 2px rgba(117,116,117,1);
+    -moz-box-shadow: -6px 7px 14px 2px rgba(117,116,117,1); box-shadow: -6px 7px 14px 2px rgba(117,116,117,1); "
+		width="1100px" id="wdw_content" 	apply="com.inei.gob.content.controller.ContentController"
+		height="1500px">
+		<borderlayout style="boder:0px 0px; ">
+			<north height="100px">
+				<image src="/images/banner_1.jpg" height="100px"
+					width="1100px" />
+			</north>
+			<center>
+				<vbox>
+					<div>
+
+						<div style="margin:5px auto;" width="95%">
+							<h:table>
+								<h:tr>
+
+									<h:td>
+										<h:font
+											style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+											Bienvenidos al Sistema de la
+											Encuesta Mensual de
+											Remuneraciones del Sector
+											Público (EMERSEP), le
+											agradecemos su valiosa
+											colaboración por la
+											información proporcionada.
+											Usted encontrará la guía y
+											pautas necesarias para el
+											correcto diligenciamiento
+											del formulario, el cual
+											contiene información básica
+											para el registro de la
+											información.
+										</h:font>
+									</h:td>
+								</h:tr>
+							</h:table>
+						</div>
+
+						<h:table width="100%">
+							<h:tr>
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup1.png"
+										id="img_menu_1" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup2.png"
+										id="img_menu_2" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup3.png"
+										id="img_menu_3" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup4.png"
+										id="img_menu_4" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup4_1.jpg"
+										id="img_menu_4_1" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup4_2.jpg"
+										id="img_menu_4_2" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+
+
+								<h:td width="20%">
+									<h:br />
+									<image src="/images/menup5.png"
+										id="img_menu_5" style="cursor:pointer;" />
+									<h:br />
+								</h:td>
+
+
+
+							</h:tr>
+						</h:table>
+
+					</div>
+
+
+					<div height="700px">
+
+						<childInclude id="ventana_hijo"
+							style="margin: 1px auto;">
+						</childInclude>
+
+					</div>
+
+				</vbox>
+
+			</center>
+			<south>
+				<div style="margin:0 auto;">
+					<h:table width="100%">
+						<h:tr>
+							<h:td>
+								<div
+									style="margin:0 auto;text-align:center;" width="400px">
+									<h:font
+										style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+
+										Av. Gral. Garzón 654 - 658,
+										Jesús María
+										<h:br />
+										Lima-Perú Teléfono: 652-0000
+										203-2640 - Fax: 431-1340 Call
+										Center: 0800 44 070
+										<h:br />
+										infoinei@inei.gob.pe
+										<h:br />
+									</h:font>
+								</div>
+							</h:td>
+						</h:tr>
+					</h:table>
+
+				</div>
+			</south>
+		</borderlayout>
+
+
+
+
+	</window>
+
+
+
+
+
+</zk>

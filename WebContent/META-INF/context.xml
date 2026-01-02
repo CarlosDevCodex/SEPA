@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Context>
+  <Resource	name="jdbc/sisipp"
+    			auth="Container"
+            	type="javax.sql.DataSource"
+            	factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+            	driverClassName="net.sourceforge.jtds.jdbc.Driver"
+            	validationQuery="SELECT 1"
+            	testWhileIdle="true"
+            	timeBetweenEvictionRunsMillis="300000"	
+				username="Sa"
+				password="Sa123456"
+				url="jdbc:jtds:sqlserver://127.0.0.1:1433/BD_REMUN_06_11_2017;instance=sqlexpress"
+                maxActive="24"
+            	maxIdle="10"
+            	maxWait="10000"
+            	removeAbandonedTimeout="60"
+              	removeAbandoned="true"
+              	logAbandoned="true"
+              	testOnBorro1w="true" >
+              	
+   </Resource>
+</Context>
+
+
+
+
+<!-- 
+<Context>
+  <Resource	name="jdbc/sisipp"
+    			auth="Container"
+            	type="javax.sql.DataSource"
+            	factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+            	driverClassName="net.sourceforge.jtds.jdbc.Driver"
+            	validationQuery="SELECT 1"
+            	testWhileIdle="true"
+            	timeBetweenEvictionRunsMillis="300000"
+            	username="cramosa"
+				password="cr4m0s@INEI2017"
+				url="jdbc:jtds:sqlserver://192.168.203.178:49490/BD_REMUN_06_11_2017"
+                maxActive="24"
+            	maxIdle="10"
+            	maxWait="10000"
+            	removeAbandonedTimeout="60"
+              	removeAbandoned="true"
+              	logAbandoned="true"
+              	testOnBorrow="true" >
+              	
+   </Resource>
+</Context>
+-->

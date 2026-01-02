@@ -1,0 +1,79 @@
+<?page title="Auto Generated index.zul"?>
+<zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
+	<window id="wdw_login"
+		apply="com.inei.gob.login.controller.LoginController" width="100%"
+		height="100%" style="background-color:#90EE90;">
+		<div width="100%">
+			<image src="/images/banner_login.jpg" />
+		</div>
+		<div height="350px" width="700px"
+			style="border:1.7px solid #C1C1C1;margin: 50px auto;background:#FFFFFF;">
+			<h:table>
+				<h:tr>
+					<h:td style="width:100px;"><!-- imagnes a la  left -->
+					</h:td>
+					<h:td style="width:550px;">
+						<!-- zona a la right -->
+						<h:br />
+						<h:table>
+							<h:tr>
+								<h:td h:colspan="2"
+									style="background-color:#FFFFD4;">
+									<h:br />
+									<space />
+									<label
+										value="" />
+									<h:br />
+									<h:br />
+								</h:td>
+							</h:tr>
+							<h:tr>
+								<h:td h:colspan="2">
+									<h:br />
+									<image  
+										src="/images/icono_pregunta.gif" />
+									<label value="Página de Ingreso." />
+								</h:td>
+							</h:tr>
+							<h:tr>
+								<h:td h:colspan="2">
+									<h:br />
+									<label
+										value="
+										Ingrese su usuario (R.U.C.) y contraseña para acceder al Formulario Electrónico de la Encuesta Especial de Productos de Agroexportación.
+                                        En caso de no recordar o haber olvidado sus credenciales de acceso, comuníquese con nosotros al correo electrónico: info@inei.gob.pe
+.										" />
+									<h:br />
+								</h:td>
+							</h:tr>
+							<h:tr>
+								<h:td>
+									<label value="Usuario" />
+								</h:td>
+								<h:td>
+									<textbox id="txt_user" value=""  constraint="no empty:Ingrese el usuario" />
+								</h:td>
+							</h:tr>
+							<h:tr>
+								<h:td>
+									<label value="Password" />
+								</h:td>
+								<h:td>
+									<textbox id="txt_password" type="password"
+										  value="" constraint="no empty:Ingrese la Password" />
+								</h:td>
+							</h:tr>
+							<h:tr>
+								<h:td h:colspan="2">
+									<button label="Ingresar"
+										image="/images/icono_login.gif" id="btn_accept" />
+								</h:td>
+							</h:tr>
+						</h:table>
+						<!--    fin de la zona  a la right  -->
+					</h:td>
+				</h:tr>
+			</h:table>
+		</div>
+	</window>
+</zk>

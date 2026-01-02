@@ -1,0 +1,34 @@
+<?page title="Añadir Nuevo Cargo" contentType="text/html;charset=UTF-8"?>
+<zk>
+<window   id="wn_addOther"  closable="true" apply="com.dtie.gob.other.controller.OtherController"   title="Añadir" border="normal"  height="120px" width="500px">
+	<borderlayout>
+		<north/>
+		<center>
+		<grid>
+		<columns>
+			<column label="" width="350px"/>
+			<column label=""/>
+		</columns>
+		<rows>
+			<row>
+			
+			<vbox>
+			<hbox>
+			<label value="Específique :" />
+			<textbox  id="tb_position"  width="250px" constraint="no empty" maxlength="250" />
+			</hbox>
+			
+			<label id="lbl_msg" />
+			
+			</vbox>
+			
+			 <button label="Guardar"  id="bn_add"/>
+			</row>
+		</rows>
+	</grid>
+		</center>
+		<south/>
+	</borderlayout>
+
+</window>
+</zk>

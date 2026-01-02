@@ -1,0 +1,117 @@
+<window border="none" width="820px" height="890px" closable="true"
+	xmlns:h="http://www.w3.org/1999/xhtml"
+	style="border:0px;boder-color:white;">
+
+	<div style="margin:10px  30px;">
+		<h:table>
+			<h:tr>
+				<h:td>
+					<div>
+						<h:font
+							style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+
+							Contáctenos.
+
+						</h:font>
+						<h:br />
+						<h:br />
+					</div>
+				</h:td>
+			</h:tr>
+
+
+			<h:tr>
+				<h:td>
+					<div>
+						<h:font
+							style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+
+
+							Con el fin de brindar mayor información
+							acerca de la Encuesta, nos puede visitar en
+							la dirección de la SEDE CENTRAL en horario
+							de oficina o consultar vía telefónica. Sede
+							Central. Dirección: Av. General Garzón N°
+							658-Jesús María, Lima, Lima o comuníquese a
+							la central telefónica 203-2640 / 652-0000, a
+							los anexos 9374, 9378 o a los correos
+							electrónicos: wchambic@inei.gob.pe;
+							ruben.jacobi@inei.gob.pe, desde las 8 a.m. a
+							1 p.m. y 2 p.m. a 6 p.m.
+
+						</h:font>
+						<h:br />
+						<h:br />
+					</div>
+
+
+
+				</h:td>
+			</h:tr>
+
+
+
+			<h:tr>
+				<h:td>
+					<div>
+						<h:font
+							style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+
+
+							Sede Central.
+
+
+
+						</h:font>
+						<h:br />
+						<h:br />
+					</div>
+
+
+
+				</h:td>
+			</h:tr>
+
+
+			<h:tr>
+				<h:td>
+					<div>
+						<h:font
+							style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+
+
+							Dirección: Av. General Garzón N° 658-Jesús
+							María, Lima, Lima o comuníquese a la central
+							telefónica 203-2640 / 652-0000, a los anexos
+							9374, 9378 o a los correos electrónicos:
+							wchambic@inei.gob.pe;
+							ruben.jacobi@inei.gob.pe, desde las 8 a.m. a
+							1 p.m. y 2 p.m. a 6 p.m.
+
+						</h:font>
+						<h:br />
+						<h:br />
+					</div>
+
+
+
+				</h:td>
+			</h:tr>
+
+
+
+
+
+		</h:table>
+
+	</div>
+
+</window>

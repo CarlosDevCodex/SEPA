@@ -1,0 +1,66 @@
+<window border="none" width="820px" height="890px" closable="true"
+	xmlns:h="http://www.w3.org/1999/xhtml" apply="com.dtie.gob.document.controller.DocumentController"
+	
+	style="border:0px;boder-color:white;">
+
+	<div style="margin:10px  30px;">
+		<h:table>
+			<h:tr>
+				<h:td>
+
+					<h:font
+						style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+						La Dirección de Indicadores Económicos a través
+						del Instituto Nacional de Estadística e
+						Informática, pone a disposición de las
+						instituciones informantes y del público en
+						general los documentos referentes a la Base
+						Legal.
+					</h:font>
+					<h:br />
+					<h:br />
+
+				</h:td>
+			</h:tr>
+
+
+			<h:tr>
+				<h:td>
+					<div style="margin-left:20px;">
+
+						<h:font
+							style="
+						FONT-SIZE: 11px; LINE-HEIGHT: 1.5em;  FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+                        TEXT-DECORATION: none;">
+							<image src="/images/icono_item.gif" />
+							<label value="Ficha Técnica (pdf)"  id="lbl_ficha_tecnica" style="text-decoration: underline;cursor:pointer;" />
+							
+							<h:br />
+							<image src="/images/icono_item.gif" />
+							<label value="Resolución Jefatural (pdf)" id="lbl_resolucion_jefatural" style="text-decoration: underline;cursor:pointer;" />
+							
+							<h:br />
+							
+							<image src="/images/icono_item.gif" />
+							<label value="Base Legal (pdf)"   id="lbl_base_legal" style="text-decoration: underline;cursor:pointer;"/>
+							
+
+						</h:font>
+						<h:br />
+						<h:br />
+					</div>
+				</h:td>
+			</h:tr>
+
+
+
+
+
+
+		</h:table>
+
+	</div>
+
+</window>

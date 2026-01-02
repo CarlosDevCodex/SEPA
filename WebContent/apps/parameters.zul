@@ -1,0 +1,90 @@
+<zk  xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
+<window id="wdw_parameters"    apply="com.inei.gob.parameters.controller.ParametersController"  border="none" width="350px"  style="background-color: #EDEDED;" >
+		
+		<groupbox mold="3d" closable="false">
+			<caption label="Ingresar Fecha de Registro de la Información" style="font-weight: bold;" />
+			<groupbox>
+				<caption label="Periodo" />
+				<div align="right" style="padding: 4px">
+					<separator bar="true" />
+				</div>
+				<div>
+					<h:form id="f" name="f" >
+
+						<grid fixedLayout="true"
+							sclass="GridLayoutNoBorder" style="border:0px" >
+							<columns>
+								<column width="25%" />
+								<column width="75%" />
+							</columns>
+							<rows>
+						
+						
+							<row>
+							<label value="Entidad" />
+							
+							 <label  id="ll_entity"  />
+								
+								
+								
+								
+							
+							
+							</row>
+							
+								<row>
+							<label value="Año" />
+								
+  		                        <textbox id="tb_year"  constraint="no empty:Ingrese el año."   maxlength="4"   width="60%"   >
+											<attribute w:name="doKeyPress_">
+														<![CDATA[
+														function(evt){if(!this._shallIgnore(evt,"0123456789"))
+														this.$doKeyPress_(evt);
+														} 
+														]]>
+										</attribute>
+										</textbox>
+
+
+
+								</row>
+									<row>
+									<label value="Mes" />
+									   <listbox id="lb_month" mold="select" rows="1" width="60%" height="20px" style="select {font-family: sans-serif; font-size: 11px;}">
+										<listitem    value="00"   label="-seleccione-" />
+										<listitem    value="01"   label="Enero" />
+										<listitem    value="02"   label="Febrero" />
+										<listitem    value="03"   label="Marzo" />
+										<listitem    value="04"   label="Abril" />
+										<listitem    value="05"   label="Mayo" />
+										<listitem    value="06"   label="Junio" />
+										<listitem    value="07"   label="Julio" />
+										<listitem    value="08"   label="Agosto" />
+										<listitem    value="09"   label="Setiembre" />
+										<listitem    value="10"   label="Octubre" />
+										<listitem    value="11"   label="Noviembre" />
+										<listitem    value="12"   label="Diciembre" />
+										
+									</listbox>
+
+								</row>
+								
+								<row spans="2" height="20px">
+									<div align="center">
+										<button id="bt_accept"   style="font-family: sans-serif; font-size: 11px;"  image="/images/check1.png"  label="Aceptar" />
+										<space spacing="20px" />
+										<button id="bt_exit"  style="font-family: sans-serif; font-size: 11px;"  image="/images/btn_exitdoor2_16x16.gif" label="Cerrar" />
+									
+									</div>
+								</row>
+							</rows>
+						</grid>
+					</h:form>
+				</div>
+	
+			</groupbox>
+	
+		</groupbox>
+	
+	</window>
+</zk>

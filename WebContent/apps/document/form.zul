@@ -1,0 +1,5 @@
+<window   id="wdw_coument"  border="none" width="100%" apply="com.inei.gob.document.controller.documentController">
+ <iframe   id="ifr_document"    width="100%"  height="890px"/>
+
+
+</window>

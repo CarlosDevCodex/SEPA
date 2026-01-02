@@ -1,0 +1,294 @@
+<?page title="grid" contentType="text/html;charset=UTF-8"?>
+<zk>
+<window title="grid" border="normal"   id="window" apply="info.info">
+
+<div>
+<button label="click"  id="btn_limpiar" />
+
+</div>
+<grid   id="grid">
+    <auxhead>
+        <auxheader label="GRUPO / CATEGORÍA OCUPACIONAL "  rowspan="3" />
+        <auxheader label="CARGO ESTRUCTURAL"  rowspan="3"  />
+        <auxheader label="POBLACIÓN OCUPADA (PO)" colspan="4"/>
+        <auxheader label="REMUNERACIÓN PERMANENTE" colspan="7"/>
+        <auxheader label=""  rowspan="5" />
+        
+        
+    </auxhead>
+    
+        <auxhead>
+        
+        <auxheader label="Nombrado" rowspan="2"/>
+        <auxheader label="Contratados" rowspan="2"/>
+        <auxheader label="Otros" rowspan="2"/>
+        <auxheader label="TOTAL" rowspan="2"/>
+       
+        <auxheader label="REMUNERACIÓN Y OBLIGACIONES" colspan="3"/>
+        <auxheader label="INCENTIVOS" colspan="3"/>
+        <auxheader label="TOTAL MENSUAL PERMANENTE" rowspan="2"/>
+    
+ 
+       
+    </auxhead>
+    
+      <auxhead>
+        <auxheader label="Remuneración imponible" />
+        <auxheader label="Cargo Social" />
+        <auxheader label="Ingresos no Imponible" />
+        <auxheader label="AETA" />
+        <auxheader label="CAFAE" />
+        <auxheader label="OTROS" />
+   
+
+ 
+        
+    </auxhead>
+    
+    
+    
+    
+      <auxhead>
+        <auxheader label="TOTAL GENERAL" colspan="2"/>
+        <auxheader ><intbox   id="ibx_d_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_e_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_f_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_g_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_h_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_i_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_j_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_k_35"  width="55px" /> </auxheader>
+         <auxheader ><intbox   id="ibx_l_35"  width="55px" /> </auxheader>
+         <auxheader ><textbox  value="2" /> </auxheader>
+         <auxheader ><textbox  value="1" /> </auxheader>
+    
+    </auxhead>
+
+    <columns visible="false">
+    
+        <column label="1" /><column label="2"/><column label="3" width="70px"/>
+        <column label="4" width="80px" /><column label="5" width="64px"/><column label="6" width="64px"/>
+        <column label="7"/><column label="8"/><column label="8"/>
+        <column label="10"/><column label="11"/><column label="12"/>
+        <column label="13"/>
+     
+    </columns>
+       
+       <!-- CABECERA -->
+
+       <row>
+       <cell  rowspan="3"><label value="GRUPO / CATEGORÍA OCUPACIONAL" /></cell>
+       <cell  rowspan="3"><label value="CARGO ESTRUCTURAL" /></cell>
+       <cell  colspan="4"><label value="POBLACIÓN OCUPADA (PO)" /></cell>
+       <cell  colspan="7"><label value="REMUNERACIÓN PERMANENTE" /></cell>
+       <cell  rowspan="3"></cell>
+       </row>
+
+       <row>
+       <cell rowspan="2" ><label value="Nombrado" /></cell>
+       <cell rowspan="2" ><label value="Contratados" /></cell>
+       <cell rowspan="2" ><label value="Otros" /></cell>
+       <cell rowspan="2"  ><label value="TOTAL" /></cell>
+       
+       
+       <cell colspan="3" ><label value="REMUNERACIÓN Y OBLIGACIONES" /></cell>
+       <cell colspan="3" ><label value="INCENTIVOS" /></cell>
+       <cell  rowspan="2"><label value="TOTAL MENSUAL PERMANENTE" /></cell>
+       </row>
+
+
+       <row>
+       <cell ><label value="Remuneración imponible" /></cell>
+       <cell ><label value="Cargo Social" /></cell>
+       <cell ><label value="Ingresos no Imponible" /></cell>
+       <cell ><label value="AETA" /></cell>
+       <cell ><label value="CAFAE" /></cell>
+       <cell ><label value="OTROS" /></cell>
+       
+       </row>
+
+       
+<!-- /CABECERA -->
+
+
+ <row>
+       
+       <cell  colspan="2"><label value="TOTAL RÉGIMEN PÚBLICO ADMINISTRATIVO" /></cell>
+       <intbox   id="ibx_d_80"  width="55px" />
+       <intbox   id="ibx_e_80"  width="55px" />
+       <intbox   id="ibx_f_80"  width="55px" />
+       <intbox   id="ibx_g_80"  width="55px" />
+       <intbox   id="ibx_h_80"  width="55px" />
+       <intbox   id="ibx_i_80"  width="55px" />
+       <intbox   id="ibx_j_80"  width="55px" />
+       <intbox   id="ibx_k_80"  width="55px" />
+       <intbox   id="ibx_l_80"  width="55px" />
+       <intbox   id="ibx_m_80"  width="55px" />
+       <intbox   id="ibx_n_80"  width="55px" />
+       <label value="" />
+     
+        </row>
+       
+       
+       
+       <row   >
+       
+       <cell  rowspan="17"><label value="FUNCIONARIO Y DIRECTIVO" /></cell>
+       <label value="Subtotal Funcionarios y Directivos" />
+       <intbox   id="ibx_d_81"  width="55px" />
+       <intbox   id="ibx_e_81"  width="55px" />
+       <intbox   id="ibx_f_81"  width="55px" />
+       <intbox   id="ibx_g_81"  width="55px" />
+       <intbox   id="ibx_h_81"  width="55px" />
+       <intbox   id="ibx_i_81"  width="55px" />
+       <intbox   id="ibx_j_81"  width="55px" />
+       <intbox   id="ibx_k_81"  width="55px" />
+       <intbox   id="ibx_l_81"  width="55px" />
+       <intbox   id="ibx_m_81"  width="55px" />
+       <intbox   id="ibx_n_81"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_81" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_81" />
+       </hbox>
+       
+       
+        </row>
+        
+          <row  >
+      
+       <label value="Funcionario 8"   />
+       <intbox   id="ibx_d_82"  width="55px" />
+       <intbox   id="ibx_e_82"  width="55px" />
+       <intbox   id="ibx_f_82"  width="55px" />
+       <intbox   id="ibx_g_82"  width="55px" />
+       <intbox   id="ibx_h_82"  width="55px" />
+       <intbox   id="ibx_i_82"  width="55px" />
+       <intbox   id="ibx_j_82"  width="55px" />
+       <intbox   id="ibx_k_82"  width="55px" />
+       <intbox   id="ibx_l_82"  width="55px" />
+       <intbox   id="ibx_m_82"  width="55px" />
+       <intbox   id="ibx_n_82"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_82" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_82" />
+       </hbox>
+       
+
+     
+        </row>
+        
+       <row>
+       <label value="Funcionario 7"   />
+       <intbox   id="ibx_d_83"  width="55px" />
+       <intbox   id="ibx_e_83"  width="55px" />
+       <intbox   id="ibx_f_83"  width="55px" />
+       <intbox   id="ibx_g_83"  width="55px" />
+       <intbox   id="ibx_h_83"  width="55px" />
+       <intbox   id="ibx_i_83"  width="55px" />
+       <intbox   id="ibx_j_83"  width="55px" />
+       <intbox   id="ibx_k_83"  width="55px" />
+       <intbox   id="ibx_l_83"  width="55px" />
+       <intbox   id="ibx_m_83"  width="55px" />
+       <intbox   id="ibx_n_83"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_83" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_83" />
+       </hbox>
+     
+        </row>    
+     
+    <row>
+       <label value="Funcionario 6"   />
+       <intbox   id="ibx_d_84"  width="55px" />
+       <intbox   id="ibx_e_84"  width="55px" />
+       <intbox   id="ibx_f_84"  width="55px" />
+       <intbox   id="ibx_g_84"  width="55px" />
+       <intbox   id="ibx_h_84"  width="55px" />
+       <intbox   id="ibx_i_84"  width="55px" />
+       <intbox   id="ibx_j_84"  width="55px" />
+       <intbox   id="ibx_k_84"  width="55px" />
+       <intbox   id="ibx_l_84"  width="55px" />
+       <intbox   id="ibx_m_84"  width="55px" />
+       <intbox   id="ibx_n_84"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_84" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_84" />
+       </hbox>
+     
+        </row>    
+        
+        
+        
+        
+        
+       <row>
+       <label value="Funcionario 5"   />
+       <intbox   id="ibx_d_85"  width="55px" />
+       <intbox   id="ibx_e_85"  width="55px" />
+       <intbox   id="ibx_f_85"  width="55px" />
+       <intbox   id="ibx_g_85"  width="55px" />
+       <intbox   id="ibx_h_85"  width="55px" />
+       <intbox   id="ibx_i_85"  width="55px" />
+       <intbox   id="ibx_j_85"  width="55px" />
+       <intbox   id="ibx_k_85"  width="55px" />
+       <intbox   id="ibx_l_85"  width="55px" />
+       <intbox   id="ibx_m_85"  width="55px" />
+       <intbox   id="ibx_n_85"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_85" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_85" />
+       </hbox>
+       </row>    
+        
+        
+        
+        
+        
+       <row>
+       <label value="Funcionario 4"   />
+       <intbox   id="ibx_d_86"  width="55px" />
+       <intbox   id="ibx_e_86"  width="55px" />
+       <intbox   id="ibx_f_86"  width="55px" />
+       <intbox   id="ibx_g_86"  width="55px" />
+       <intbox   id="ibx_h_86"  width="55px" />
+       <intbox   id="ibx_i_86"  width="55px" />
+       <intbox   id="ibx_j_86"  width="55px" />
+       <intbox   id="ibx_k_86"  width="55px" />
+       <intbox   id="ibx_l_86"  width="55px" />
+       <intbox   id="ibx_m_86"  width="55px" />
+       <intbox   id="ibx_n_86"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_86" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_86" />
+       </hbox>
+       </row>
+        
+        
+        
+        
+ <row>
+       <label value="Funcionario 4"   />
+       <intbox   id="ibx_d_86"  width="55px" />
+       <intbox   id="ibx_e_86"  width="55px" />
+       <intbox   id="ibx_f_86"  width="55px" />
+       <intbox   id="ibx_g_86"  width="55px" />
+       <intbox   id="ibx_h_86"  width="55px" />
+       <intbox   id="ibx_i_86"  width="55px" />
+       <intbox   id="ibx_j_86"  width="55px" />
+       <intbox   id="ibx_k_86"  width="55px" />
+       <intbox   id="ibx_l_86"  width="55px" />
+       <intbox   id="ibx_m_86"  width="55px" />
+       <intbox   id="ibx_n_86"  width="55px" />
+       <hbox>
+       <button   image="/images/Agregar.png"  id="btn_o_86" />
+       <button   image="/images/btn_delete_16x16.gif"  id="btn_p_86" />
+       </hbox>
+       </row>
+
+       
+       
+       
+</grid>
+
+</window>
+</zk>

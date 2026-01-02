@@ -1,0 +1,859 @@
+<?page title="Auto Generated index.zul"?>
+<window id="wn_form_defense" xmlns:h="http://www.w3.org/1999/xhtml"
+	apply="com.inei.gob.defense.controller.FormDefenseController"
+	border="none" height="98%" width="98%">
+	<tabbox maximalHeight="true">
+		<tabs>
+			<tab id="tab_public_rules"
+				label="RÉGIMEN PÚBLICO (D.L. 276)" />
+			<tab id="tab_private_regime"
+				label="RÉGIMEN PRIVADO (D.L. 728)" />
+			<tab id="tab_special_races" label="CARRERAS ESPECIALES" />
+			<tab id="tab_armed_forces"
+				label="FUERZAS ARMADAS Y POLICIALES" />
+			<tab id="tab_cas"
+				label="CONTRATO ADMINISTRATIVO DE SERVICIOS (D.L. 1057)" />
+				
+			<tab id="tab_service_locators"
+				label="LOCADORES DE SERVICIOS" />
+			<tab id="tab_local" label="OTRO RÉGIMEN LABORAL" />
+			<tab id="tab_consolidated" label="CONSOLIDADO" />
+		</tabs>
+		<tabpanels>
+			<!--     RÉGIMEN PÚBLICO -->
+			<tabpanel>
+				<div>
+					<toolbar>
+
+						<toolbarbutton id="tbl_pu_em_director"
+							label="FUNCIONARIO Y DIRECTIVO " />
+						<toolbarbutton id="tbl_pu_professional"
+							label="PROFESIONALES " />
+						<toolbarbutton id="tbl_pu_technical"
+							label="TÉCNICOS " />
+						<toolbarbutton id="tbl_pu_auxiliares"
+							label="AUXILIARES " />
+
+					</toolbar>
+
+					<h:br />
+				</div>
+
+
+
+				<grid id="gd_form_defense" width="1157px"
+					sizedByContent="true" span="true" height="700px">
+
+					<auxhead style="background:#B6E1EA;">
+						<auxheader colspan="13">
+
+							<label id="lbl_fd_pu_title"
+								style="font-size:15px;font-weight: bold;" />
+
+						</auxheader>
+					</auxhead>
+
+					<auxhead>
+
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"
+							rowspan="3" style="font-size:10px;" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"
+							colspan="3" style="font-size:10px;" />
+						<auxheader label="REMUNERACIÓN PERMANENTE"
+							colspan="4" style="font-size:10px;" />
+						<auxheader label="AGUINALDO" rowspan="3"
+							style="font-size:10px;" />
+						<auxheader label="OBSERVACIÓN" rowspan="3"
+							style="font-size:10px" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"
+								id="bt_add_row" />
+							<button image="/images/btn_save2_16x16.gif"
+								id="bt_save_fd" />
+						</auxheader>
+
+
+						<auxheader rowspan="3">
+
+						</auxheader>
+
+					</auxhead>
+
+
+
+					<auxhead>
+						<auxheader label="NOMBRADO" rowspan="2"
+							style="font-size:10px;" />
+						<auxheader label="CONTRATADOS" rowspan="2"
+							style="font-size:10px;" />
+						<auxheader label="OTROS" rowspan="2"
+							style="font-size:10px;" />
+						<auxheader label="REMUNERACIÓN"
+							style="font-size:10px;" />
+						<auxheader label="INCENTIVOS" colspan="3"
+							style="font-size:10px;" />
+
+
+					</auxhead>
+
+
+
+
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label style="font-size:10px;">
+									Remuneración
+								</label>
+							</vbox>
+						</auxheader>
+
+						<auxheader>
+							<hbox>
+								<label value="AETA"
+									style="font-size:10px;" />
+								<image style="cursor:pointer"
+									popup="aeta" src="/images/QuestionmarkButton-16x16.png" />
+							</hbox>
+						</auxheader>
+
+						<auxheader>
+							<hbox>
+								<label value="CAFAE"
+									style="font-size:10px;" />
+								<image style="cursor:pointer"
+									popup="cafae" src="/images/QuestionmarkButton-16x16.png" />
+							</hbox>
+						</auxheader>
+
+						<auxheader label="OTROS"
+							style="font-size:10px;" />
+					</auxhead>
+
+					<columns visible="false">
+
+						<column label="0" width="0px" visible="false" />
+						<column label="1" width="150px" />
+						<column label="2" width="80px" />
+						<column label="3" width="84px" />
+						<column label="4" width="66px" />
+						<column label="5" width="100px" />
+						<column label="6" width="70px" />
+						<column label="7" width="75px" />
+						<column label="8" width="75px" />
+						<column label="9" width="90px" />
+						<column label="10" width="170px" />
+						<column label="11" width="100px" />
+						<column label="12" width="47px" />
+
+					</columns>
+
+					<!-- CABECERA -->
+
+				</grid>
+
+			</tabpanel>
+			<!--  FIN  RÉGIMEN PÚBLICO -->
+
+
+
+
+
+
+
+
+
+			<!-- RÉGIMEN PRIVADO  -->
+			<tabpanel>
+
+				<div>
+
+					<toolbar>
+
+						<toolbarbutton id="tlb_pr_executive"
+							label="DIRECTIVOS " />
+						<toolbarbutton id="tlb_pr_professional"
+							label="PROFESIONALES " />
+						<toolbarbutton id="tlb_pr_technical"
+							label="TÉCNICOS " />
+						<toolbarbutton id="tlb_pr_auxiliaries"
+							label="AUXILIARES " />
+
+					</toolbar>
+
+					<h:br />
+				</div>
+
+				<!--  24052018 RÉGIMENR PRIVADO -->
+
+				<grid id="gd_form_defense_private" sizedByContent="true"
+					span="true" width="1276px" height="800px">
+
+					<auxhead>
+						<auxheader colspan="10">
+							<label id="lbl_dp_rp_title"
+								style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+
+					<auxhead>
+
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"
+							rowspan="3" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"
+							colspan="2" />
+						<auxheader label="REMUNERACIÓN PERMANENTE"
+							colspan="3" />
+						<auxheader label="OBSERVACIÓN" rowspan="3" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"
+								id="bt_add_row_private" />
+							<button image="/images/btn_save2_16x16.gif"
+								id="bt_save_private" />
+						</auxheader>
+						<auxheader label="" rowspan="3" />
+
+					</auxhead>
+
+					<auxhead>
+						<auxheader label="CONTRATADOS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="OTROS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="REMUNERACIÓN" />
+						<auxheader label="INCENTIVOS" />
+						<auxheader label="GRATIFICAICÓN" rowspan="2" />
+					</auxhead>
+
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label>Remuneración</label>
+							</vbox>
+						</auxheader>
+						<auxheader label="OTROS" />
+
+					</auxhead>
+					<columns visible="false">
+						<column label="0" width="0px" visible="false" />
+						<column label="1" width="250px" />
+						<column label="2" width="140px" />
+						<column label="3" width="66px" />
+						<column label="5" width="120px" />
+						<column label="6" width="110px" />
+						<column label="7" width="120px" />
+						<column label="8" width="240px" />
+						<column label="9" width="120px" />
+						<column label="10" width="60px" />
+					</columns>
+
+					<!-- CABECERA -->
+				</grid>
+
+
+				<h:br />
+
+			</tabpanel>
+			<!--  FIN  RÉGIMEN PRIVADO  -->
+
+			<!-- 			RÉGIMEN ESPECIAL    -->
+
+
+			<tabpanel>
+
+				<div>
+					<toolbar>
+
+
+						<toolbarbutton id="tlb_sr_diplomants"
+							label="DIPLOMÁTICOS " />
+						<toolbarbutton id="tlb_sr_do_university"
+							label="DOCENTE UNIVERSITARIO " />
+						<toolbarbutton id="tlb_sr_sc_healt"
+							label="ESCALAFONADOS DE LA SALUD " />
+						<toolbarbutton id="tlb_sr_he_professional"
+							label="PROFESIONALES DE LA SALUD " />
+						<toolbarbutton id="tlb_sr_ma_judicial"
+							label="MAGISTRADOS DEL PODER JUDICIAL " />
+						<toolbarbutton id="tlb_sr_ma_reforma"
+							label="REFORMA MAGISTERIAL " />
+
+					</toolbar>
+
+					<h:br />
+				</div>
+
+
+
+				<!--  carreras especiales -->
+
+				<grid id="gd_form_defense_specialRaces" width="1337px"
+					fixedLayout="true" height="800px">
+
+					<auxhead>
+						<auxheader colspan="13">
+							<label id="lbl_df_sr_title"
+								style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+
+
+					<auxhead>
+
+
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"
+							rowspan="3" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"
+							colspan="3" />
+						<auxheader label="REMUNERACIÓN PERMANENTE"
+							colspan="5" />
+						<auxheader label="OBSERVACIÓN" rowspan="3" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"
+								id="bt_add_row_specialRaces" />
+							<button image="/images/btn_save2_16x16.gif"
+								id="bt_save_specialRaces" />
+						</auxheader>
+
+						<auxheader label="" rowspan="3" />
+
+
+					</auxhead>
+
+					<auxhead>
+						<auxheader label="NOMBRADO" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="CONTRATADOS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="OTROS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="REMUNERACIONES" />
+						<auxheader label="INCENTIVOS" colspan="3" />
+
+
+
+						<auxheader label="AGUINALDO" rowspan="2" />
+
+
+
+					</auxhead>
+
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label>Remuneración</label>
+
+							</vbox>
+						</auxheader>
+
+
+						<auxheader>
+
+							<hbox>
+
+
+								<label value="AETA" />
+								<image style="cursor:pointer"
+									popup="aeta" src="/images/QuestionmarkButton-16x16.png" />
+
+							</hbox>
+
+						</auxheader>
+
+
+
+
+
+						<auxheader>
+
+							<hbox>
+
+
+								<label value="CAFAE" />
+								<image style="cursor:pointer"
+									popup="cafae" src="/images/QuestionmarkButton-16x16.png" />
+
+							</hbox>
+
+
+						</auxheader>
+
+
+
+
+						<auxheader label="OTROS" />
+					</auxhead>
+
+
+
+					<columns visible="false">
+
+						<column label="0" width="50px" visible="false" />
+						<column label="1" width="220px" />
+						<column label="2" width="100px" />
+						<column label="3" width="100px" />
+						<column label="4" width="66px" />
+						<column label="5" width="125px" />
+						<column label="6" width="75px" />
+						<column label="7" width="75px" />
+						<column label="8" width="75px" />
+						<column label="9" width="100px" />
+						<column label="10" width="180px" />
+						<column label="11" width="101px" />
+						<column label="12" width="70px" />
+
+					</columns>
+
+					<!-- CABECERA -->
+
+				</grid>
+
+
+
+
+
+
+
+
+			</tabpanel>
+
+
+
+
+
+			<!-- 			 FIN ÉGIMEN ESPECIAL -->
+
+			<!--  FUERZAS ARMADAS C   -->
+
+			<tabpanel>
+
+				<div>
+					<toolbar>
+
+						<toolbarbutton id="tlb_af_pe_army"
+							label="EJÉRCITO PERUANO " />
+						<toolbarbutton id="tlb_af_ma_wa_peru"
+							label="MARINA DE GUERRA DEL PERÚ " />
+						<toolbarbutton id="tlb_af_ai_fo_peru"
+							label="FUERZA AÉREA DEL PERÚ " />
+						<toolbarbutton id="tlb_af_na_po_peru"
+							label="POLICÍA NACIONAL DEL PERÚ " />
+
+					</toolbar>
+
+					<h:br />
+				</div>
+
+
+				<grid id="gd_form_defense_armedForce" width="1222px"
+					height="800px">
+					<auxhead>
+						<auxheader colspan="13">
+							<label id="lbl_df_af_title"
+								style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+					<auxhead>
+
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"  rowspan="3" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"  	      colspan="3" />
+						<auxheader label="REMUNERACIÓN PERMANENTE"  	  colspan="5" />
+						<auxheader label="OBSERVACIÓN" rowspan="3"       />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png" 	     id="bt_add_row_armedForce" />
+							<button image="/images/btn_save2_16x16.gif"  id="bt_save_armedForce" />
+						</auxheader>
+						<auxheader label="" rowspan="3" />
+					</auxhead>
+					<auxhead>
+						<auxheader label="NOMBRADO" rowspan="2" 	style="font-weight: bold;" />
+						<auxheader label="CONTRATADOS" rowspan="2"  	style="font-weight: bold;" />
+						<auxheader label="OTROS" rowspan="2"  	style="font-weight: bold;" />
+						<auxheader label="REMUNERACIÓN" />
+						<auxheader label="INCENTIVOS" colspan="3" />
+						<auxheader label="AGUINALDO" rowspan="2" />
+
+					</auxhead>
+
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label>Remuneración</label>
+
+							</vbox>
+						</auxheader>
+
+
+						<auxheader>
+
+							<hbox>
+
+
+								<label value="AETA" />
+								<image style="cursor:pointer"
+									popup="aeta" src="/images/QuestionmarkButton-16x16.png" />
+
+							</hbox>
+
+						</auxheader>
+
+
+
+
+
+						<auxheader>
+
+							<hbox>
+
+
+								<label value="CAFAE" />
+								<image style="cursor:pointer"
+									popup="cafae" src="/images/QuestionmarkButton-16x16.png" />
+
+							</hbox>
+
+
+						</auxheader>
+
+
+						<auxheader label="OTROS" />
+					</auxhead>
+
+
+					<columns visible="false">
+						<column label="0" width="49px" visible="false" />
+						<column label="1" width="150px" />
+						<column label="2" width="99px" />
+						<column label="3" width="102px" />
+						<column label="4" width="66px" />
+						<column label="5" width="120px" />
+						<column label="6" width="75px" />
+						<column label="7" width="75px" />
+						<column label="8" width="75px" />
+						<column label="9" width="100px" />
+						<column label="10" width="200px" />
+						<column label="11" width="100px" />
+						<column label="12" width="60px" />
+
+
+
+					</columns>
+
+					<!-- CABECERA -->
+
+				</grid>
+
+
+
+				<popup id="aeta" width="300px">
+					<html>
+
+
+						
+						<![CDATA[
+
+						Asignación Extraordinaría por Trabajo
+						Asistencial
+
+						]]>
+						
+						
+						
+					</html>
+				</popup>
+
+				<popup id="cafae" width="300px">
+					<html>
+
+
+						
+						<![CDATA[
+
+						Comite de Adminsitración del Fondo de Asistencia
+						y Estímulo.
+
+						]]>
+						
+						
+						
+					</html>
+				</popup>
+
+
+
+
+			</tabpanel>
+
+			<!-- FUERZAS ARMADAS C -->
+
+
+			<!-- CAS -->
+
+			<tabpanel>
+
+				<div>
+					<toolbar>
+						<toolbarbutton id="tlb_cas_cas" label="CAS " />
+					</toolbar>
+					<h:br />
+				</div>
+
+
+				<!-- 				CAS -->
+
+				<grid id="gd_form_defense_cas" width="1169px"
+					height="800px">
+					<auxhead>
+						<auxheader colspan="10">
+							<label id="lbl_ca_ca_title"
+								style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+
+					<auxhead>
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"
+							rowspan="3" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"
+							colspan="2" />
+						<auxheader label="REMUNERACIÓN PERMANENTE"
+							colspan="3" />
+						<auxheader label="OBSERVACIÓN" rowspan="3" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"
+								id="bt_add_row_cas" />
+							<button image="/images/btn_save2_16x16.gif"
+								id="bt_save_cas" />
+						</auxheader>
+						<auxheader label="" rowspan="3" />
+					</auxhead>
+
+					<auxhead>
+						<auxheader label="CONTRATADOS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="OTROS" rowspan="2"
+							style="font-weight: bold;" />
+						<auxheader label="REMUNERACIÓN" />
+						<auxheader label="INCENTIVOS" />
+						<auxheader label="AGUINALDO" rowspan="2" />
+					</auxhead>
+
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label>Remuneración</label>
+							</vbox>
+						</auxheader>
+
+
+						<auxheader label="OTROS" />
+					</auxhead>
+
+
+
+					<columns visible="false">
+						<column label="0" width="50px" visible="false" />
+						<column label="1" width="250px" />
+						<column label="2" width="100px" />
+						<column label="3" width="66px" />
+						<column label="4" width="123px" />
+						<column label="5" width="120px" />
+						<column label="6" width="100px" />
+						<column label="7" width="250px" />
+						<column label="8" width="100px" />
+						<column label="9" width="60px" />
+					</columns>
+
+					<!-- CABECERA -->
+				</grid>
+
+			</tabpanel>
+
+			<!--  FIN CAS  -->
+			<!--   LOCADORES DE SERVICIOS -->
+			<tabpanel>
+				<div>
+					<toolbar>
+						<toolbarbutton id="tbl_pu_em_service_locators"  	label="LOCADORES DE SERVICIOS" />
+					</toolbar>
+					<h:br/>
+				</div>
+				<grid id="gd_form_service_locators" width="1080px" 	sizedByContent="true" span="true" height="700px">
+					<auxhead style="background:#B6E1EA;">
+						<auxheader colspan="7">
+							<label id="lbl_fd_ls_title" style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+					<auxhead>
+						<auxheader label="CARGO ESTRUCTURAL"    colspan="2" rowspan="3" style="font-size:10px;" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"  	     colspan="1" style="font-size:10px;" />
+						<auxheader label="REMUNERACIÓN PERMANENTE" 	      style="font-size:10px;" /> 
+						<auxheader label="OBSERVACIÓN" rowspan="3"	     style="font-size:10px" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"  id="bt_add_row_ls" />
+							<button image="/images/btn_save2_16x16.gif" 	id="bt_save_ls" />
+						</auxheader>
+						<auxheader rowspan="3"></auxheader>
+					</auxhead>
+					<auxhead>
+						<auxheader label="CONTRATADOS" rowspan="2"  	style="font-size:10px;" />
+						<auxheader label="REMUNERACIÓN"  rowspan="2" 	style="font-size:10px;" />
+						
+					</auxhead>
+					<auxhead>
+						
+						<auxheader>
+							<hbox>
+								<label value="AETA" 	style="font-size:10px;" />
+								<image style="cursor:pointer" 	popup="aeta" src="/images/QuestionmarkButton-16x16.png" />
+							</hbox>
+						</auxheader>
+					</auxhead>
+					<columns visible="false">
+						<column label="0" width="0px" visible="false" />
+						<column label="1" width="150px" />
+						<column label="2" width="84px" />
+						<column label="3" width="100px" />
+						<column label="5" width="190px" />
+						<column label="6" width="100px" />
+						<column label="7" width="47px" />
+					</columns>
+
+					<!-- CABECERA -->
+
+				</grid>
+
+			</tabpanel>
+
+
+
+
+
+
+			<!--    FIN DE LOCADORES DE SERVICIOS -->
+
+			<!--  OTRO RÉGIMEN LABORAL  -->
+
+
+			<tabpanel>
+
+				<div>
+
+					<toolbar>
+						<toolbarbutton id="tlb_cas_local"
+							label="OTRO RÉGIMEN LABORAL " />
+					</toolbar>
+
+					<h:br />
+				</div>
+
+
+				<grid id="gd_form_defense_local" width="1305px"
+					height="850px">
+
+					<auxhead>
+						<auxheader colspan="11">
+							<label id="lbl_ca_local_title"
+								style="font-size:15px;font-weight: bold;" />
+						</auxheader>
+					</auxhead>
+
+					<auxhead>
+
+						<auxheader label="CARGO ESTRUCTURAL" colspan="2"  	rowspan="3" />
+						<auxheader label="POBLACIÓN OCUPADA (PO)"   />
+						<auxheader label="REMUNERACIÓN PERMANENTE" colspan="4" />
+						<auxheader label="OBSERVACIÓN" rowspan="3" />
+						<auxheader rowspan="3" align="center">
+							<button image="/images/Agregar.png"   id="bt_add_row_local" />
+							<button image="/images/btn_save2_16x16.gif"  	id="bt_save_local" />
+						</auxheader>
+						<auxheader label="" rowspan="3" />
+
+					</auxhead>
+
+					<auxhead>
+						<auxheader label="PERSONAL" rowspan="2" 	style="font-weight: bold;" />
+						<auxheader label="REMUNERACIÓN" />
+						<auxheader label="INCENTIVOS"  colspan="3" />
+					</auxhead>
+					
+					<auxhead>
+						<auxheader>
+							<vbox>
+								<label>Remuneración</label>
+							</vbox>
+						</auxheader>
+						<auxheader>
+							<vbox>
+								<label>AETA</label>
+								<image style="cursor:pointer" 	popup="AETA" src="/images/QuestionmarkButton-16x16.png" />
+							</vbox>
+						</auxheader>
+						<auxheader>
+							<vbox>
+								<label>CAFAE</label>
+								<image style="cursor:pointer" 	popup="CAFAE" src="/images/QuestionmarkButton-16x16.png" />
+							</vbox>
+						</auxheader>
+						<auxheader>
+							<vbox>
+								<label>OTROS</label>
+								<image style="cursor:pointer" 	popup="OTROS" src="/images/QuestionmarkButton-16x16.png" />
+							</vbox>
+						</auxheader>
+
+
+
+					</auxhead>
+
+					<columns visible="false">
+						<column label="0" width="50px" visible="false" />
+						<column label="carga estructural" width="350px" />
+						<column label="personal" width="145px" />
+						<column label="remuneración" width="150px" />
+						
+						<column label="aeta" width="70px" />
+						<column label="cafae" width="70px" />
+						<column label="otros" width="70px" />
+						
+						
+						<column label="observación" width="275px" />
+						<column label="eliminar" width="125px" />
+						<column label="mensaje" width="50px" />
+					</columns>
+
+					<!-- CABECERA -->
+
+				</grid>
+
+
+
+
+
+			</tabpanel>
+
+
+			<!--  FIN SIN RÉGIMEN LABORAL   -->
+
+
+
+			<!--    CONSOLIDADO -->
+
+			<tabpanel>
+				<toolbar>
+					<toolbarbutton id="tl_download" label="Descargar"
+						image="/images/xls.png" />
+				</toolbar>
+				<iframe id="ifr_report_a" width="100%" height="600px" />
+
+
+			</tabpanel>
+
+			<!-- CONSOLIDADO -->
+
+		</tabpanels>
+	</tabbox>
+
+
+
+</window>
