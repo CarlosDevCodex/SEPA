@@ -2,34 +2,72 @@
 <?meta content="text/html; charset=UTF-8" pageEncoding="UTF-8" ?>
 <?component name="childInclude" extends="include" progressing="true" ?>
 <zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
-	<window id="wdw_poll" border="none" width="1100px" height="100%"
-		style="margin:0 auto; boder:1px 1px;border-radius: 25px 25px 25px 25px;-moz-border-radius: 25px 25px 25px 25px;-webkit-border-radius: 25px 25px 25px 25px;
-    border: 0px solid #000000;   -webkit-box-shadow: -6px 7px 14px 2px rgba(117,116,117,1);
-    -moz-box-shadow: -6px 7px 14px 2px rgba(117,116,117,1); box-shadow: -6px 7px 14px 2px rgba(117,116,117,1); ">
-		<borderlayout>
+
+	<window id="wdw_poll" border="none"   width="100%" height="100%" 
+		>
+		<hbox height="100%"  width="100%">
+		<div style="
+    width:100px;
+    height:100%;
+    background-image:url('/images/lt_left.png');
+    background-repeat: repeat-y;
+    background-size: auto;
+">
+</div>
+		<div width="1100px" height="100%"  style="
+        margin:0 auto;
+        background:#ffffff;
+        border:1px solid #8C9195;
+        border-radius:8px;
+        overflow:hidden;
+        -webkit-box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
+        -moz-box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
+        box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
+    " >
+		<borderlayout    >
 			<north>
 				<div>
-					<div style="height:80.75px">
-						<image src="/images/banner_content.fw.png" />
-					</div>
-					<div
-						style="width:200px;height:25px;margin:2px auto;font-color:#4682B4;font-size:25px;">
-						<hbox>
-							<label value="Fecha :" />
-							<label id="lbl_day" value="" />
-							-
-							<label id="lbl_nameMonth" value="" />
-							-
-							<label id="lbl_year" value="" />
-						</hbox>
-					</div>
-					<div
-						style="width:300px;height:24px;margin:3px auto;">
 
-						RESOLUCIÓN JEFATURAL N' 028-2015 INEI
-					</div>
+					<hbox width="100%" align="center" pack="center"
+						style="min-height:100px; padding:10px;">
 
-			
+						<!-- Logo izquierdo -->
+						<image src="/images/logo_left.png" width="200px"
+							height="80px" style="object-fit:contain;" />
+
+
+						<!-- Títulos -->
+						<vbox align="center" pack="center"
+							style="width:650px;">
+
+							<label
+								value="ENCUESTA ESPECIAL DE PRODUCTOS DE AGROEXPORTACIÓN"
+								style="font-size:20px; font-weight:bold; color:#1b643c;" />
+
+							<label value="(PRODUCCIÓN Y PRECIOS)"
+								style="font-size:15px; font-weight:bold; color:#1b643c;" />
+
+							<label
+								value="Resolución Jefatural N° 0171-2025-INEI"
+								style="font-size:13px; color:#1b643c;" />
+						</vbox>
+
+
+
+						<!-- Logo derecho (corregido) -->
+						<image src="/images/logo_right.png"
+							width="200px" height="80px"
+							style="object-fit:contain; display:block;" />
+
+
+
+
+
+
+					</hbox>
+
+
+
 
 					<!-- 	barra toolbar -->
 					<div>
@@ -53,16 +91,16 @@
 			<center autoscroll="true">
 				<vbox>
 					<div>
-					
-				 <div width="100%" height="45px"
-						style="border:solid 1px  #8C9195;margin:0px auto;background:#FEF8DE;padding:10px;">
-						<label
-							value="ESTA INFORMACIÓN ES DE CARÁCTER ESTRICTAMENTE ESTADÍSTICO Y SE ENCUENTRA PROTEGIDA POR EL SECRETO ESTADÍSTICO (D.LEG. N° 604 y ART. 97 DEL  D.S. N° 043-2001-PCM). LA ENCUESTA TIENE COMO ÚNICO OBJETIVO OBTENER DATOS ESTADÍSTICOS PARA LA ESTIMACIÓN DE LA ACTIVIDAD PRODUCTIVA DEL PAÍS.
+
+						<div width="100%" height="45px"
+							style="border:solid 1px  #8C9195;margin:0px auto;padding:5px;color:green;font-weight:bold;">
+							<label
+								value="ESTA INFORMACIÓN ES DE CARÁCTER ESTRICTAMENTE ESTADÍSTICO Y SE ENCUENTRA PROTEGIDA POR EL SECRETO ESTADÍSTICO (D.LEG. N° 604 y ART. 97 DEL  D.S. N° 043-2001-PCM). LA ENCUESTA TIENE COMO ÚNICO OBJETIVO OBTENER DATOS ESTADÍSTICOS PARA LA ESTIMACIÓN DE LA ACTIVIDAD PRODUCTIVA DEL PAÍS.
 						" />
 
-					</div>
-					
-					
+						</div>
+
+
 						<div
 							style="
     width:100%;
@@ -170,7 +208,10 @@
                      vertical-align:middle;">
 										<label
 											style="font-weight:bold;">
-											1.4 DIRECCIÓN (Avenida, Calle, Jirón, Pasaje, Autopista, Nombre de vía, N° , Referencia)
+											1.4 DIRECCIÓN (Avenida,
+											Calle, Jirón, Pasaje,
+											Autopista, Nombre de vía, N°
+											, Referencia)
 										</label>
 									</h:td>
 
@@ -195,10 +236,10 @@
 
 
 
-<!-- UBICACION -->
+							<!-- UBICACION -->
 
 
-<h:table cellpadding="0" cellspacing="0"
+							<h:table cellpadding="0" cellspacing="0"
 								style="width:1100px; border: 1px solid green; border-collapse: collapse;">
 
 								<!-- Cabecera -->
@@ -241,47 +282,43 @@
 								<h:tr>
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
-											<listbox id="lb_department"
-											 mold="select" rows="1" width="330px"
+
+										<listbox id="lb_department"
+											mold="select" rows="1" width="330px"
 											style="text-align:center; background-color:#E8F5E9"
 											height="20px" />
-											
-											
+
+
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
 										<listbox id="lb_province"
-										     mold="select" rows="1" width="440px"
-											height="20px" 
-											style="text-align:center; background-color:#E8F5E9"
-											/>
-											
+											mold="select" rows="1" width="440px" height="20px"
+											style="text-align:center; background-color:#E8F5E9" />
+
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
 										<listbox id="lb_district"
-											 mold="select" rows="1" width="330px"
-											height="20px" 
-											style="text-align:center; background-color:#E8F5E9"
-											/>
+											mold="select" rows="1" width="330px" height="20px"
+											style="text-align:center; background-color:#E8F5E9" />
 									</h:td>
 								</h:tr>
 
 							</h:table>
 
 
-<!-- FIN UBICACIÓN -->
+							<!-- FIN UBICACIÓN -->
 
 
-<!-- CORREO DE  LA EMPRESA -->
+							<!-- CORREO DE  LA EMPRESA -->
 
 
 
 
-<h:table cellpadding="0" cellspacing="0"
+							<h:table cellpadding="0" cellspacing="0"
 								style="width:1100px; border: 1px solid green; border-collapse: collapse;">
 
 								<!-- Cabecera -->
@@ -293,7 +330,9 @@
                      vertical-align:middle;">
 										<label
 											style="font-weight:bold;">
-											1.5 CORREO ELECTRONICO DEL REPRESENTANTE LEGAL DE LA EMPRESA
+											1.5 CORREO ELECTRONICO DEL
+											REPRESENTANTE LEGAL DE LA
+											EMPRESA
 										</label>
 									</h:td>
 
@@ -306,7 +345,8 @@
                      vertical-align:middle;">
 										<label
 											style="font-weight:bold;">
-											1.6 N° TELEF. DE EMPRESA y ANEXO
+											1.6 N° TELEF. DE EMPRESA y
+											ANEXO
 										</label>
 									</h:td>
 								</h:tr>
@@ -315,27 +355,27 @@
 								<h:tr>
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
-											<textbox id="txtCorreoEmpresa"
+
+										<textbox id="txtCorreoEmpresa"
 											width="770px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-											
-											
-											
+
+
+
 									</h:td>
 
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
+
 										<textbox id="txtTelefono"
 											width="330px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-										
+
 									</h:td>
 								</h:tr>
 
@@ -346,7 +386,7 @@
 
 
 
-<!-- FIN DE CORREO DE EMPRESA -->
+							<!-- FIN DE CORREO DE EMPRESA -->
 
 
 
@@ -356,14 +396,14 @@
 
 						</div>
 
-						<space width="1px" />
+
 
 						<!--    SECCION DE RESPONSABLE -->
 
-						
 
 
-<div
+
+						<div
 							style="
     width:100%;
     padding:5px;
@@ -376,16 +416,15 @@
     align-items:center;
     justify-content:center;
 ">
-							<label
-								value="IV. DATOS DEL INFORMANTE"
+							<label value="IV. DATOS DEL INFORMANTE"
 								style="font-size:15px;font-weight:bold;color:#ffffff" />
 						</div>
-							<!-- 						  INFORMACIÓN DE LA ENTIDAD -->
+						<!-- 						  INFORMACIÓN DE LA ENTIDAD -->
 						<div style="width:100%;">
 
-						
 
-<h:table cellpadding="0" cellspacing="0"
+
+							<h:table cellpadding="0" cellspacing="0"
 								style="width:1100px; border: 1px solid green; border-collapse: collapse;">
 
 								<!-- Cabecera -->
@@ -397,9 +436,9 @@
                      vertical-align:middle;">
 										<label
 											style="font-weight:bold;">
-										 
- 	
-4.1 NOMBRE Y APELLIDOS
+
+
+											4.1 NOMBRE Y APELLIDOS
 
 										</label>
 									</h:td>
@@ -431,46 +470,46 @@
 								<h:tr>
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
-											<textbox id="txtNombre"
+
+										<textbox id="txtNombre"
 											width="600px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-											
-											
+
+
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
+
 										<textbox id="txtTel"
 											width="250px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-											
+
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
-											<textbox id="txtMovil"
-											  width="250px"
-											  style="text-transform:uppercase;
+
+										<textbox id="txtMovil"
+											width="250px"
+											style="text-transform:uppercase;
                                              text-align:center;
                                              background-color:#E8F5E9;" />
-                                        
+
 									</h:td>
 								</h:tr>
 
 							</h:table>
-							
-						
-						
-												
 
-<h:table cellpadding="0" cellspacing="0"
+
+
+
+
+							<h:table cellpadding="0" cellspacing="0"
 								style="width:1100px; border: 1px solid green; border-collapse: collapse;">
 
 								<!-- Cabecera -->
@@ -482,9 +521,9 @@
                      vertical-align:middle;">
 										<label
 											style="font-weight:bold;">
-										 
- 	
-4.4 CORREO ELECTRÓNICO
+
+
+											4.4 CORREO ELECTRÓNICO
 
 										</label>
 									</h:td>
@@ -500,46 +539,45 @@
 										</label>
 									</h:td>
 
-									
+
 								</h:tr>
 
 								<!-- Campos -->
 								<h:tr>
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
-											<textbox id="txtCorreo"
+
+										<textbox id="txtCorreo"
 											width="600px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-											
-											
+
+
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										
+
 										<textbox id="txtCargo"
 											width="491px"
 											style="text-transform:uppercase;
                             text-align:center;
                             background-color:#E8F5E9;" />
-											
+
 									</h:td>
-								
+
 								</h:tr>
 
 							</h:table>
 						</div>
 						<!--  FIN   SECCION DE RESPONSABLE -->
-						<h:br />
 
 
 
-  
-<vbox align="center" pack="center"
-      style="
+
+						<vbox align="center" pack="center"
+							style="
         width:100%;
         padding:5px;
         background:#1b643c;
@@ -547,23 +585,27 @@
         border:1px solid #8C9195;
       ">
 
-    <label
-        value="III. OBSERVACIONES Y SUGERENCIAS"
-        style="font-size:15px;font-weight:bold;color:#ffffff;text-align:center;" />
+							<label
+								value="III. OBSERVACIONES Y SUGERENCIAS"
+								style="font-size:15px;font-weight:bold;color:#ffffff;text-align:center;" />
 
-    <label
-        value="(Registre actualizaciones, alcances, información particular que explique algún evento particular o lo que considere pertinente)"
-        style="font-size:13px;color:#ffffff;text-align:center;" />
+							<label
+								value="(Registre actualizaciones, alcances, información particular que explique algún evento particular o lo que considere pertinente)"
+								style="font-size:13px;color:#ffffff;text-align:center;" />
 
-</vbox>
-						 
-								
-								
-								
-						
-						<div width="100%" height="77px"
-							style="border:solid 1px  #8C9195;margin:0px auto;background:#FFFFCC;padding:10px;">
-							
+						</vbox>
+
+
+
+
+
+						<div width="100%"
+							style="border:solid 1px  #8C9195;margin:0px auto;height:50px;">
+
+							<textbox id="txtObservacion" width="1100px"
+								style="text-transform:uppercase;
+                            text-align:center;
+                            background-color:#E8F5E9;" />
 
 
 
@@ -598,10 +640,25 @@
 			<south />
 
 		</borderlayout>
+		
+		</div>
+		
+			</hbox>
 	</window>
 
 	<popup id="telefono" width="300px">
 		<html>
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -612,6 +669,17 @@
 
 
 			]]>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
 			
 			
 			
