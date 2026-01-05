@@ -1,0 +1,12 @@
+	<!-- Sección III: OBSERVACIONES -->
+						<vbox align="center" pack="center" sclass="section-header">
+							<label value="III. OBSERVACIONES Y SUGERENCIAS" 
+								   sclass="section-header-title" />
+							<label value="(Registre actualizaciones, alcances, información particular que explique algún evento particular o lo que considere pertinente)" 
+								   sclass="section-header-subtitle" />
+						</vbox>
+
+						<div sclass="observations-container">
+							<textbox id="txtObservacionesSugerencias" 
+									 sclass="form-textbox field-observaciones" />
+						</div>

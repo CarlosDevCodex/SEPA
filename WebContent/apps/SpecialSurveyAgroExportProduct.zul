@@ -1,20 +1,31 @@
 <?page id="paginaIndex" title="" cacheable="false" 	language="xul/html" zscriptLanguage="Java" ?>
 <?meta content="text/html; charset=UTF-8" pageEncoding="UTF-8" ?>
 <?component name="childInclude" extends="include" progressing="true" ?>
-<zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:w='client'>
+<zk xmlns:h="http://www.w3.org/1999/xhtml" xmlns:c='client'>
+	<window id="wdwFormulario" border="none" width="100%" height="100%"
+		apply="com.dtie.gob.poll.controller.SurveysController">
+		<style>
+			.form_textbox { text-align: center; font-size: 13px;
+			background-color: #E8F5E9; color: #1b643c; font-weight:
+			bold; text-transform: uppercase;
 
-	<window id="wdw_poll" border="none"   width="100%" height="100%" 
-		>
-		<hbox height="100%"  width="100%">
-		<div style="
-    width:100px;
-    height:100%;
-    background-image:url('/images/lt_left.png');
-    background-repeat: repeat-y;
-    background-size: auto;
-">
-</div>
-		<div width="1100px" height="100%"  style="
+
+			}
+
+			.form_listbox{
+
+			text-align:center; background-color:#E8F5E9; font-size:
+			13px; background-color: #E8F5E9; color: #1b643c;
+			font-weight: bold; text-transform: uppercase;
+
+			}
+
+		</style>
+
+		<space height="1px" />
+
+		<borderlayout width="1100px" height="100%"
+			style="
         margin:0 auto;
         background:#ffffff;
         border:1px solid #8C9195;
@@ -23,78 +34,80 @@
         -webkit-box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
         -moz-box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
         box-shadow:-6px 7px 14px 2px rgba(117,116,117,1);
-    " >
-		<borderlayout    >
-			<north>
-				<div>
+    ">
 
-					<hbox width="100%" align="center" pack="center"
-						style="min-height:100px; padding:10px;">
-
-						<!-- Logo izquierdo -->
-						<image src="/images/logo_left.png" width="200px"
-							height="80px" style="object-fit:contain;" />
+			<center autoscroll="true" border="none">
 
 
-						<!-- Títulos -->
-						<vbox align="center" pack="center"
-							style="width:650px;">
+				<vbox>
 
-							<label
-								value="ENCUESTA ESPECIAL DE PRODUCTOS DE AGROEXPORTACIÓN"
-								style="font-size:20px; font-weight:bold; color:#1b643c;" />
-
-							<label value="(PRODUCCIÓN Y PRECIOS)"
-								style="font-size:15px; font-weight:bold; color:#1b643c;" />
-
-							<label
-								value="Resolución Jefatural N° 0171-2025-INEI"
-								style="font-size:13px; color:#1b643c;" />
-						</vbox>
-
-
-
-						<!-- Logo derecho (corregido) -->
-						<image src="/images/logo_right.png"
-							width="200px" height="80px"
-							style="object-fit:contain; display:block;" />
-
-
-
-
-
-
-					</hbox>
-
-
-
-
-					<!-- 	barra toolbar -->
 					<div>
 
+						<hbox width="100%" align="center" pack="center"
+							style="min-height:100px; padding:10px;">
+
+							<!-- Logo izquierdo -->
+							<image src="/images/logo_left.png"
+								width="200px" height="80px" style="object-fit:contain;" />
 
 
-						<toolbar>
-							<toolbarbutton label="Periodo"
-								id="tl_menu_parameters" />
-							<toolbarbutton label="Cerrar"
-								id="tl_menu_exit" />
-						</toolbar>
+							<!-- Títulos -->
+							<vbox align="center" pack="center"
+								style="width:650px;">
 
+								<label
+									value="ENCUESTA ESPECIAL DE PRODUCTOS DE AGROEXPORTACIÓN"
+									style="font-size:20px; font-weight:bold; color:#1b643c;" />
+
+								<label value="(PRODUCCIÓN Y PRECIOS)"
+									style="font-size:15px; font-weight:bold; color:#1b643c;" />
+
+								<label
+									value="Resolución Jefatural N° 0171-2025-INEI"
+									style="font-size:13px; color:#1b643c;" />
+							</vbox>
+
+
+
+							<!-- Logo derecho (corregido) -->
+							<image src="/images/logo_right.png"
+								width="200px" height="80px"
+								style="object-fit:contain; display:block;" />
+
+						</hbox>
+
+
+
+
+						<!-- 	barra toolbar -->
+						<div>
+
+
+
+							<toolbar>
+								<toolbarbutton label="Periodo"
+									id="tl_menu_parameters" />
+								<toolbarbutton label="Cerrar"
+									id="tl_menu_exit" />
+							</toolbar>
+
+
+						</div>
+						<!-- 	 fin  barra toolbar -->
 
 					</div>
-					<!-- 	 fin  barra toolbar -->
 
-				</div>
 
-			</north>
-			<center autoscroll="true">
-				<vbox>
+
+
+
+
+
 					<div>
 
 						<div width="100%" height="45px"
-							style="border:solid 1px  #8C9195;margin:0px auto;padding:5px;color:green;font-weight:bold;">
-							<label
+							style="border:solid 1px  #8C9195;margin:0px auto;padding:5px;">
+							<label style="color:green;font-weight:530;"
 								value="ESTA INFORMACIÓN ES DE CARÁCTER ESTRICTAMENTE ESTADÍSTICO Y SE ENCUENTRA PROTEGIDA POR EL SECRETO ESTADÍSTICO (D.LEG. N° 604 y ART. 97 DEL  D.S. N° 043-2001-PCM). LA ENCUESTA TIENE COMO ÚNICO OBJETIVO OBTENER DATOS ESTADÍSTICOS PARA LA ESTIMACIÓN DE LA ACTIVIDAD PRODUCTIVA DEL PAÍS.
 						" />
 
@@ -167,26 +180,19 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 										<textbox id="txtRuc"
-											width="330px" maxlength="11"
-											style="text-align:center; background-color:#E8F5E9;" />
+											width="330px" maxlength="11" sclass="form_textbox" />
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										<textbox id="txtRazon"
-											width="440px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox id="txtRazonSocial"
+											width="440px" sclass="form_textbox" />
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
 										<textbox id="txtNombreComercial"
-											width="330px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+											width="327px" sclass="form_textbox" />
 									</h:td>
 								</h:tr>
 
@@ -219,11 +225,8 @@
 								<h:tr>
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										<textbox id="txtdIRECCION"
-											width="1100px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox id="txtDireccion"
+											width="1098px" sclass="form_textbox" />
 									</h:td>
 								</h:tr>
 							</h:table>
@@ -283,9 +286,8 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<listbox id="lb_department"
-											mold="select" rows="1" width="330px"
-											style="text-align:center; background-color:#E8F5E9"
+										<listbox id="lbxDepartamento"
+											mold="select" rows="1" width="330px" sclass="form_listbox"
 											height="20px" />
 
 
@@ -293,17 +295,17 @@
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										<listbox id="lb_province"
+										<listbox id="lbxProvincia"
 											mold="select" rows="1" width="440px" height="20px"
-											style="text-align:center; background-color:#E8F5E9" />
+											sclass="form_listbox" />
 
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
-										<listbox id="lb_district"
-											mold="select" rows="1" width="330px" height="20px"
-											style="text-align:center; background-color:#E8F5E9" />
+										<listbox id="lbxDistrito"
+											mold="select" rows="1" width="329px" height="20px"
+											sclass="form_listbox" />
 									</h:td>
 								</h:tr>
 
@@ -356,11 +358,9 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtCorreoEmpresa"
-											width="770px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox
+											id="txtCorreoRepresentanteLegal" width="770px"
+											sclass="form_textbox" />
 
 
 
@@ -370,11 +370,8 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtTelefono"
-											width="330px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox id="txtAnexoEmpresa"
+											width="330px" sclass="form_textbox" />
 
 									</h:td>
 								</h:tr>
@@ -471,11 +468,8 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtNombre"
-											width="600px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox
+											id="txtNombreInformante" width="600px" sclass="form_textbox" />
 
 
 									</h:td>
@@ -483,22 +477,18 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtTel"
-											width="250px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox
+											id="txtTelefonoFijoInformante" width="250px"
+											sclass="form_textbox" />
 
 									</h:td>
 
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtMovil"
-											width="250px"
-											style="text-transform:uppercase;
-                                             text-align:center;
-                                             background-color:#E8F5E9;" />
+										<textbox
+											id="txtTelefonoMovilInformante" width="250px"
+											sclass="form_textbox" />
 
 									</h:td>
 								</h:tr>
@@ -547,11 +537,8 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtCorreo"
-											width="600px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox
+											id="txtCorreoInformante" width="600px" sclass="form_textbox" />
 
 
 									</h:td>
@@ -559,11 +546,8 @@
 									<h:td
 										style="border:1px solid green; text-align:center;">
 
-										<textbox id="txtCargo"
-											width="491px"
-											style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
+										<textbox id="txtCargoInformante"
+											width="491px" sclass="form_textbox" />
 
 									</h:td>
 
@@ -575,54 +559,42 @@
 
 
 
-
-						<vbox align="center" pack="center"
-							style="
-        width:100%;
-        padding:5px;
-        background:#1b643c;
-        height:40px;
-        border:1px solid #8C9195;
-      ">
-
-							<label
-								value="III. OBSERVACIONES Y SUGERENCIAS"
-								style="font-size:15px;font-weight:bold;color:#ffffff;text-align:center;" />
-
-							<label
-								value="(Registre actualizaciones, alcances, información particular que explique algún evento particular o lo que considere pertinente)"
-								style="font-size:13px;color:#ffffff;text-align:center;" />
-
-						</vbox>
-
-
-
-
-
-						<div width="100%"
-							style="border:solid 1px  #8C9195;margin:0px auto;height:50px;">
-
-							<textbox id="txtObservacion" width="1100px"
-								style="text-transform:uppercase;
-                            text-align:center;
-                            background-color:#E8F5E9;" />
-
-
-
-						</div>
-
-
-
-
 						<!--  tabla -->
 
 
 
-						<div id="divCenter">
+						<hbox align="center" pack="center"
+							width="100%">
 
-							<childInclude id="window_child">
-							</childInclude>
-						</div>
+							<button id="btnGuardar"
+								label="Guardar Información"
+								style="
+            background:#ffc107;
+            border:1px solid #e0a800;
+            color:#212529;
+            font-weight:600;
+            padding:10px 20px;
+            border-radius:4px;
+            cursor:pointer;
+            margin:15px 0;
+        " />
+
+							<label value="PRODUCTOS DE EXPORTACIÓN"
+								style="font-weight:bold;margin-top:1px;" />
+
+							<listbox id="lbxProducto" mold="select"
+								rows="1" width="230px" height="25px" sclass="form_listbox"
+								style="margin-top:1px;">
+								<listitem value="00"
+									label="-Seleccione-" />
+								<listitem value="01" label="Uva" />
+								<listitem value="02" label="Mango" />
+								<listitem value="03" label="Palta" />
+								<listitem value="04" label="Arándanos" />
+								<listitem value="05" label="Espárrago" />
+							</listbox>
+
+						</hbox>
 
 
 
@@ -631,62 +603,31 @@
 
 					</div>
 
+					<div id="divCenter">
 
+						<childInclude id="window_child"></childInclude>
+					</div>
 
 
 
 				</vbox>
+
+
+
+
+
+
+
+
+
 			</center>
-			<south />
+
 
 		</borderlayout>
-		
-		</div>
-		
-			</hbox>
+
 	</window>
 
-	<popup id="telefono" width="300px">
-		<html>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-			
-			<![CDATA[
-
-			(99)9999999-9999
-
-
-			]]>
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-		</html>
-	</popup>
-	<script src="/js/foo.js" defer="true" />
 	<script type="text/javascript" src="/js/jquery.maskedinput.min.js" />
 	<script type="text/javascript" src="/js/jquery.watermarkinput.js" />
 

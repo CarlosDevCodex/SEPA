@@ -1,0 +1,284 @@
+<?page title="Auto Generated index.zul"?>
+<window id="wn_form_defense" xmlns:h="http://www.w3.org/1999/xhtml"
+	border="none" height="100%" width="1090px">
+
+
+
+
+	<div
+		style="
+    width:100%;
+    padding:5px;
+    background:#1b643c;
+    height:40px;
+    color:#475F59;
+    font-weight:580;
+    border:1px solid #8C9195;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+">
+
+		<label
+			value="II. SUPERFICIE COSECHADA, PRODUCCIÓN, PRECIO Y EXPORTACIÓN (Registro por Unid. Prod.)"
+			style="font-size:15px;font-weight:bold;color:#ffffff" />
+
+
+	</div>
+
+
+
+	<grid width="1080px" sizedByContent="true">
+
+		<!-- CABECERAS AUXILIARES (NIVEL SUPERIOR) -->
+		<auxhead>
+			<auxheader colspan="2"
+				style="background:#FFFFFF;
+         
+           text-align:center;
+           font-weight:bold;">
+				<vbox spacing="0"
+					style="line-height:1.1em; text-align:center;">
+					<label
+						style="font-weight:bold;text-transform: uppercase;">
+						2.1 Unidad Productiva
+					</label>
+					<label
+						style="font-weight:bold;text-transform: uppercase;">
+						(nombre)
+					</label>
+				</vbox>
+			</auxheader>
+			<auxheader label="2.2 UBIGEO" colspan="3"
+				style="background:#FFFFFF;
+          
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="2.3 COORD. GEOGRÁFICAS"
+				style="background:#FFFFFF;
+       
+           text-align:center;
+           font-weight:bold;"
+				colspan="2" />
+			<auxheader
+				style="background:#FFFFFF;
+       
+           text-align:center;
+           font-weight:bold;">
+				<vbox spacing="0"
+					style="line-height:1.1em; text-align:center;">
+					<label style="font-weight:bold;">
+						2.4 SUPERFICIE
+					</label>
+					<label style="font-weight:bold;">COSECHADA</label>
+				</vbox>
+			</auxheader>
+			<auxheader colspan="2"
+				style="background:#FFFFFF;
+      
+           text-align:center;
+           font-weight:bold;">
+
+				<vbox spacing="0"
+					style="line-height:1.1em; text-align:center;">
+					<label style="font-weight:bold;">
+						2.5 PRODUCCIÓN
+					</label>
+					<label style="font-weight:bold;">TOTAL (t)</label>
+				</vbox>
+
+			</auxheader>
+
+			<auxheader colspan="2"
+				style="background:#FFFFFF;
+           text-align:center;
+           font-weight:bold;">
+				<vbox spacing="0"
+					style="line-height:1.1em; text-align:center;">
+					<label style="font-weight:bold;">
+						2.6 VOLUMEN EXPORTADO
+					</label>
+					<label style="font-weight:bold;">
+						COMPRADO A TERCEROS (t)
+					</label>
+				</vbox>
+			</auxheader>
+
+
+		</auxhead>
+
+		<!-- CABECERAS AUXILIARES (SEGUNDO NIVEL) -->
+		<auxhead>
+			<auxheader label="N°"
+				style="background:#FFFFFF;
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="Nombre"
+				style="background:#FFFFFF;
+          
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="Dpto."
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="Prov."
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="Dist."
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="Latitud"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="Longitud"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="Final del año"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="2018"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="2019"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="2018"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="2019"
+				style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+		</auxhead>
+
+		<!-- CABECERA PRINCIPAL DEL GRID -->
+		<columns visible="false">
+			<column width="20px" />
+			<column width="164px" />
+
+			<column width="80px" />
+			<column width="80px" />
+			<column width="80px" />
+
+			<column width="90px" />
+			<column width="90px" />
+
+			<column width="120px" />
+
+			<column width="80px" />
+			<column width="80px" />
+
+			<column width="97px" />
+			<column width="97px" />
+		</columns>
+
+		<!-- CUERPO -->
+		<rows>
+			<row>
+				
+			</row>
+		</rows>
+	</grid>
+
+	<space height="1px" />
+
+	<grid width="1080px"  sizedByContent="true">
+
+		<!-- NIVEL SUPERIOR -->
+		<auxhead>
+			<auxheader colspan="2" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  >
+				<label value="2.7 PRODUCCIÓN TOTAL EXPORTADO"  style="font-weight:bold;" />
+				<label value="(t)" style="font-weight:bold;" />
+			</auxheader>
+
+			<auxheader colspan="2" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  >
+				<label value="2.8 PRECIO EN PLANTA PARA EXPORTACIÓN 1/" style="font-weight:bold;" />
+				<label value="SOLES POR TONELADA" style="font-weight:bold;" />
+			</auxheader>
+
+			<auxheader colspan="2" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  >
+				<label value="2.9 PRECIO DE EXPORTACIÓN" style="font-weight:bold;" />
+				<label value="SOLES POR TONELADA" style="font-weight:bold;" />
+			</auxheader>
+		</auxhead>
+
+		<!-- NIVEL INFERIOR (AÑOS) -->
+		<auxhead>
+			<auxheader label="2018"  style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  />
+			<auxheader label="2019"  style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+
+			<auxheader label="2018"  style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  />
+			<auxheader label="2019" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;"  />
+
+			<auxheader label="2018" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+			<auxheader label="2019" style="background:#FFFFFF;
+           
+           text-align:center;
+           font-weight:bold;" />
+		</auxhead>
+
+		<!-- COLUMNAS REALES -->
+		<columns  visible="false">
+			<column width="135px" />
+			<column width="135px" />
+
+			<column width="214px" />
+			<column width="214px" />
+
+			<column width="190px" />
+			<column width="190px" />
+		</columns>
+
+	</grid>
+	<space height="1px" />
+
+
+</window>
